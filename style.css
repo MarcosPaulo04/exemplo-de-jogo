@@ -1,0 +1,55 @@
+body {
+  margin: 0;
+  overflow: hidden;
+  background: black;
+  color: white;
+  font-family: sans-serif;
+}
+
+.menu {
+  background: linear-gradient(to bottom, #111, #333);
+  color: white;
+  text-align: center;
+  padding-top: 100px;
+  height: 100vh;
+}
+
+button {
+  padding: 15px 30px;
+  font-size: 18px;
+  margin: 10px;
+  cursor: pointer;
+}
+
+#player {
+  position: absolute;
+  width: 50px;
+  height: 50px;
+  background: red;
+  bottom: 10px;
+  left: 50px;
+}
+
+#obstaculo {
+  position: absolute;
+  width: 50px;
+  height: 50px;
+  background: green;
+  bottom: 10px;
+  right: -60px;
+  animation: mover 2s linear infinite;
+}
+
+@keyframes mover {
+  from { right: -60px; }
+  to { right: 100vw; }
+}
+
+/* Estilo para créditos (opcional) */
+.creditos {
+  position: absolute;
+  bottom: 5px;
+  left: 5px;
+  font-size: 12px;
+  color: #aaa;
+}
